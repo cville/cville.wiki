@@ -28,6 +28,7 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 - OMEKA
 - moveon.org
 - Sunlight Foundation
+- [See Click Fix](http://en.seeclickfix.com/)
 
 #Contributions
 - **Josh**
