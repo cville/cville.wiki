@@ -43,3 +43,8 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
  - Some access to county gov
  - Access to similar initiatives in Raleigh, NC
  - School of government and open data initiatives
+- **Barrett**
+ - Coding
+ - Access to DoD/Federal gov
+ - Time/Labor
+ - (some) Project Management
