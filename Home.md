@@ -2,10 +2,10 @@ Welcome to the cville wiki!
 
 Based on our first meetup Start the ball rolling with our first face-to-face these are some areas we have identified.
 
-**Problems**
+#Problems
 - No "narratives" based info searching - like all public docs related to landmark hotel
 - No sample ballots!
-- 2 hour parking reminder
+- 2 hour # parking reminder
 - Easy access to jobs for high school & middle school students (raking leaves)
 - Everything is PDF!
 - Limited data sets available
@@ -13,7 +13,7 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 - Sidewalks and bike paths in poor condition
 - Homelessness
 
-**Solutions**
+#Solutions
 - Better Cville city website so that info can be found easier & site content can be expanded easily.
 - Crowd sourced sample ballot program - if we need to recreate the database
 - rss/ics for local websites/calendars
@@ -21,7 +21,7 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 - Non-binding resolution to provide data in csv/machine readable format
 - Petitions
 
-**Resources**
+#Resources
 - SmartCville
 - Charlottesville Tomorrow/Cvillepedia
 - Counsel US
@@ -29,3 +29,8 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 - moveon.org
 - Sunlight Foundation
 
+#Contributions
+- **Josh**
+ - networking & (some) coding
+- **Jody** - Organizing and some coding
+- **Danielle** - 
