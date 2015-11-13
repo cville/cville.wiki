@@ -5,7 +5,7 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 #Problems
 - No "narratives" based info searching - like all public docs related to landmark hotel
 - No sample ballots!
-- 2 hour # parking reminder
+- 2 hour parking reminder
 - Easy access to jobs for high school & middle school students (raking leaves)
 - Everything is PDF!
 - Limited data sets available
