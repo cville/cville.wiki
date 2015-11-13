@@ -31,6 +31,14 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 
 #Contributions
 - **Josh**
- - networking & (some) coding
-- **Jody** - Organizing and some coding
-- **Danielle** - 
+ - networking
+ - (some) coding
+- **Jody**
+ - Organizing
+ - some coding
+- **Danielle**
+ - Time
+ - Project Management
+ - Some access to county gov
+ - Access to similar initiatives in Raleigh, NC
+ - School of government and open data initiatives
