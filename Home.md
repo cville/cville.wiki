@@ -26,7 +26,7 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 - Charlottesville Tomorrow/Cvillepedia
 - [Counsel US](https://www.cvillecouncil.us/)
 - [OMEKA](http://omeka.org/)
-- moveon.org(http://front.moveon.org/)
+- [moveon.org](http://front.moveon.org/)
 - [Sunlight Foundation](http://sunlightfoundation.com/)
 - [See Click Fix](http://en.seeclickfix.com/)
 
