@@ -10,7 +10,7 @@
 * Create a free app that provides this same data
 
 ## Possible expansions 
-(depending on how many people involved... what I call "human bandwidth"):
+(depending on how many people involved... what I call "human bandwidth")
 * Mailing campaign that targets registration
 * App that also facilitates registration and other voting-method issues, such as absentee voting. (For registration, we may be able to easily leverage a site like https://www.usvotefoundation.org)
 * If we get a ton of "human bandwidth", include Albemarle county
