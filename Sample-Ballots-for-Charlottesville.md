@@ -14,6 +14,7 @@
 * Mailing campaign that targets registration
 * App that also facilitates registration and other voting-method issues, such as absentee voting. (For registration, we may be able to easily leverage a site like https://www.usvotefoundation.org)
 * If we get a ton of "human bandwidth", include Albemarle county
+* [Google Civic Information API](https://developers.google.com/civic-information/?hl=en) can help us add depth to the sample ballots
 
 ## Why this pitch? 
 * A presidential election year is the best time to impact voter turnout
