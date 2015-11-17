@@ -52,3 +52,8 @@ Based on our first meetup Start the ball rolling with our first face-to-face the
 - Access to DoD/Federal gov
 - Time/Labor
 - (some) Project Management
+
+### Lucas A
+- Promotion
+- Time/Labor
+- Some coding
