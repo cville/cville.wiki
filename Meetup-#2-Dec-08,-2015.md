@@ -12,13 +12,13 @@ Discussion - sample ballots
 ##Action Items
 
 ###City Council - Jessica 
-- [] When is the sample ballot created and released? 
-- [] Do they share it with other groups? (meaning us) 
-- [] Is Cville only one district 
+- [ ] When is the sample ballot created and released? 
+- [ ] Do they share it with other groups? (meaning us) 
+- [ ] Is Cville only one district 
  
 ###Voter Information Database - Jody 
-- [] How much does the database cost? 
-- [] What are the terms and conditions? 
+- [ ] How much does the database cost? 
+- [ ] What are the terms and conditions? 
  
 ###General Coordination - Andrew 
-- [] How did Cville Tomorrow/League of Women Voters/Daily Progress send out their mailers? What criteria did they use on who to send to?
+- [ ] How did Cville Tomorrow/League of Women Voters/Daily Progress send out their mailers? What criteria did they use on who to send to?
