@@ -11,12 +11,12 @@ Discussion - sample ballots
 
 ##Action Items
 
-###City Council - Jessica @caljess599 
+###City Council - Jessica
 - [ ] When is the sample ballot created and released? 
 - [ ] Do they share it with other groups? (meaning us) 
 - [ ] Is Cville only one district 
  
-###Voter Information Database - Jody @jhwhite
+###Voter Information Database - Jody
 - [ ] How much does the database cost? 
 - [ ] What are the terms and conditions? 
  
