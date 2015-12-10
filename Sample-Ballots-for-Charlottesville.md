@@ -23,6 +23,6 @@
 
 ## First questions
 * How much is this going to cost, and how do we pay? 
-* What kind of privacy/legal limitations are we going to face in regard to getting/storing/using voter registration data? Is this data anyone can just have, or not? _The VA Dept of Elections will [sell you the data for registered voters](http://elections.virginia.gov/candidatepac-info/client-services/index.html).  The invoice for the city is $99 to get a registered voter list.
+* What kind of privacy/legal limitations are we going to face in regard to getting/storing/using voter registration data? Is this data anyone can just have, or not? _The VA Dept of Elections will [sell you the data for registered voters](http://elections.virginia.gov/candidatepac-info/client-services/index.html).  The invoice for the city is $99 to get a registered voter list._
 * Assuming we can/do get the data we need, what obstacles will we face before we can leverage it (e.g., are we going to get a pdf or a printout and have to reinvent the wheel?)
 
