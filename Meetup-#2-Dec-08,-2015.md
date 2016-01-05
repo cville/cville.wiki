@@ -31,3 +31,25 @@ Yes, there is only one ballot for the entire city.
  
 ###General Coordination - Andrew 
 - [ ] How did Cville Tomorrow/League of Women Voters/Daily Progress send out their mailers? What criteria did they use on who to send to?
+
+
+Lucas Ames [10:14 AM] 
+I finally got some information back from the state.  The cost for the registered voter list in the city is only $99, I will add the info to Github.
+
+Barrett Harber [12:17 PM] 
+@lucas: Did they say if there are any licensing restrictions on it?
+
+Lucas Ames [12:40 PM] 
+The information would be licensed to us exclusively for promoting "voter participation and registration by means of a communication or mailing without intimidation or pressure."  Need to sign confirming exact type of usage.
+
+Jody White [1:13 PM] 
+Woo hoo. @lucas  did my action items!
+
+jessica otey [1:36 PM] 
+@jhwhite:  are those action items on the wiki now?(edited)
+
+Jody White [1:37 PM] 
+Yeah, I put them up yesterday?
+
+jessica otey [1:44 PM] 
+okay thanks!
