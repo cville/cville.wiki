@@ -27,29 +27,62 @@ Yes, there is only one ballot for the entire city.
 
 ###Voter Information Database - Jody @jhwhite
 - [ ] How much does the database cost? 
+
+The cost for the registered voter list in the city is only $99.
+
 - [ ] What are the terms and conditions? 
+
+The information would be licensed to us exclusively for promoting "voter participation and registration by means of a communication or mailing without intimidation or pressure."  Need to sign confirming exact type of usage.
  
 ###General Coordination - Andrew 
 - [ ] How did Cville Tomorrow/League of Women Voters/Daily Progress send out their mailers? What criteria did they use on who to send to?
 
+Here is the email received in reply to an inquiry.
 
-Lucas Ames [10:14 AM] 
-I finally got some information back from the state.  The cost for the registered voter list in the city is only $99, I will add the info to Github.
+> Dear Mr. Grimshaw,
 
-Barrett Harber [12:17 PM] 
-@lucas: Did they say if there are any licensing restrictions on it?
+> Thank you for reaching out to the LWV.  It is a timely inquiry because I will be attending a meeting of the Albemarle County Electoral Board tomorrow morning and will be happy to inquire about the issues you raise.  
 
-Lucas Ames [12:40 PM] 
-The information would be licensed to us exclusively for promoting "voter participation and registration by means of a communication or mailing without intimidation or pressure."  Need to sign confirming exact type of usage.
+> The League of Women Voters of the Charlottesville Area covers the counties of Albemarle, Fluvanna, Greene, Nelson, and parts of Louisa.  I can tell you that it would be financially impossible to mail such a ballot.  Even the cost of getting out a hard copy Voter Guide for which the League is historically known across the nation has moved beyond our reach.  We partnered with Charlottesvilee Tomorrow the past two elections in order to do this and could only cover Albemarle County.   Costs exceed  $32,000.  And that is with a lot of help from the printer.
 
-Jody White [1:13 PM] 
-Woo hoo. @lucas  did my action items!
+> The LWVUS began the Project VOTE411 several years ago.  The goal was an electonic version of the traditional Voter Guide accessible across the country - think calling 911.  This has had technical difficulties - think ACA - but is much improved.  It allowed citizens in some areas to see what was on their ballot but in most cases did not let you see exactly what you would face at the voting booth.  
 
-jessica otey [1:36 PM] 
-@jhwhite:  are those action items on the wiki now?(edited)
+> Problems to overcome:  many different types of voting formats within the state and often within the same district;  Legislative permission 
 
-Jody White [1:37 PM] 
-Yeah, I put them up yesterday?
+> The Electoral Board meeting is open to the public.  Wednesday Jan 6, 2016  9:30 am  McIntire Rd County Office Bldg.  Rm 130.
 
-jessica otey [1:44 PM] 
-okay thanks!
+> Join the LWV - open to all.      There is always room especially for people interested in Voter Service.
+
+> I hope you will keep me apprised of how you proceed.
+
+> Sincerely,     Kerin Yates, President, League of Women Voters of the Charlottesville Area
+> ________________________________________
+> Date: Tue, 5 Jan 2016 12:56:27 -0500
+> From: gerrykruger@embarqmail.com
+> To: kerinyates@hotmail.com
+> Subject: Fwd: LWV and sample ballots
+> Hi Kerin,
+
+> I received this email and thought you should see it.  Gerry
+> ________________________________________
+> From: "Andrew S. Grimshaw (ag8t)" <ag8t@eservices.virginia.edu>
+> To: gerrykruger@embarqmail.com
+> Cc: "Jessica Otey" <jotey@me.com>
+> Sent: Tuesday, January 5, 2016 12:47:53 PM
+> Subject: LWV and sample ballots
+> Hello Gerry,
+> My name is Andrew Grimshaw, I am a member of Open Source Civics Charlottesville (OSCC). One of the issues the members want to address is sample ballots. Many of the members have lived in other states where one is mailed a sample ballot – an exact duplicate of what you will see in the voting booth – before the election. That does not seem to be the case here in Virginia. They want to construct a system that would automatically send sample ballots to registered voters in Charlottesville with a sample ballot.
+ 
+> I pointed out to them that this sort of activity is what one normally expects the League of Women Voters to do (they did in my hometown in Indiana), and that rather than go out and re-invent the wheel we should check with the League first.
+ 
+> Thus my email to you. 
+ 
+> We are aware of the fact sheet LWV sends out, with candidate statements, etc., but not any sort of sample ballot. 
+ 
+> So, my questions to you are:
+> 1)  Are we mistaken, does the LWV send out a sample ballot?
+> 2)  Is there a reason we cannot discern why doing so is not possible? E.G. it is against the law in Virginia.
+> 3)  Is there an interest at LWV in doing such a thing?
+ 
+> Andrew Grimshaw
+> The OSCC is a small group of tech-oriented Charlottesville citizens who formed up at the most recent Charlottesville B-Camp. 
