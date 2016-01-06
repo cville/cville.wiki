@@ -19,7 +19,7 @@ The city has responded by saying:
 a) he is requesting records that don't exist (which is not true)
 b) the medium (the database) is not "regularly in use" (also not true)
 
-### Jim's also working on state auditor files so that records are available and comparable
+Jim's also working on state auditor files so that records are available and comparable
 
 ## Moving forward with OSCC
 
@@ -36,10 +36,10 @@ City Hall Annex
 But how to make it fun? 
 
 ## Action items
-[] Schedule next meeting (check schedule for next week) with online option (Jessica/Lucas)
-[] Contact Rosanna Bencoach (Jessica)
-[] Respond to LOWV email re asking about perceived legislative difficulties (Andrew)
-[] Agenda for next meeting (Jessica et al)
+- [ ] Schedule next meeting (check schedule for next week) with online option (Jessica/Lucas)
+- [ ] Contact Rosanna Bencoach (Jessica)
+- [ ] Respond to LOWV email re asking about perceived legislative difficulties (Andrew)
+- [ ] Agenda for next meeting (Jessica et al)
 
 ## In Attendance:
 Andrew
