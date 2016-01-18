@@ -18,3 +18,13 @@ Discussion of what kinds of data transparency we could see people wanting, the k
 Next meeting will be at the City Council meeting (Tues, Jan. 19th). Jessica will take her 3 minutes to introduce the group and do an "ask" regarding sample ballots. Anyone else in the group is welcome to speak and of course attend.
 
 [[Here's what Jessica will say to City Council|Jessica to City Council]]
+
+### Attendance
+#### At the library
+* Jessica 
+* Nan
+* Andrew 
+* Lucas 
+* Malcolm
+#### via QiqoChat
+* Jody
