@@ -4,7 +4,7 @@ The Open Source Civics Charlottesville Group was founded after a present/share h
 
 # Meetups
 <!-- Add the last meetup to the top of this list -->
-- [[Meetup #3 Jan 05 2016|Meetup #3 Jan 05, 2016]]
+- [[Meetup #3 Jan 05, 2016|Meetup #3 Jan 05 2016]]
 - [[Meetup #2 Dec 08, 2015]]
 - [[Meetup #1 Nov 12, 2015]]
 
