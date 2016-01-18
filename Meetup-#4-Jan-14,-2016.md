@@ -20,11 +20,12 @@ Next meeting will be at the City Council meeting (Tues, Jan. 19th). Jessica will
 [[Here's what Jessica will say to City Council|Jessica to City Council]]
 
 ### Attendance
-#### At the library
+****At the library
 * Jessica 
 * Nan
 * Andrew 
 * Lucas 
 * Malcolm
-#### via QiqoChat
+
+**** via QiqoChat
 * Jody
